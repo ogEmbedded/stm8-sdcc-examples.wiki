@@ -19,7 +19,7 @@
 ### STM8L Examples
 [Simple blink](https://github.com/ogEmbedded/stm8-sdcc-examples/tree/master/stm8l/blink)
 
-\#\#TODO: Extended blink with interrupt
+[Extended blink with interrupt](https://github.com/ogEmbedded/stm8-sdcc-examples/tree/master/stm8l/blink-interrupt)
 
 \#\#TODO: Clock configuration
 
