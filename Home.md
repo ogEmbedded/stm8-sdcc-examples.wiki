@@ -1,5 +1,5 @@
 # Examples for the STM8S and STM8L microcontroller
-## For use with the Small Devices Compiler Collection (SDCC)
+## For use with the Small Devices C Compiler (SDCC)
 
 ### STM8S Examples
 \#\#TODO: Simple blink
